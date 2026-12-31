@@ -34,8 +34,8 @@ android {
     applicationId = "com.wtk_apps.workoutbro"
     minSdk = 24
     targetSdk = 36
-    versionCode = 17
-    versionName = "2.2.7"
+    versionCode = 18
+    versionName = "2.2.8"
   }
 
   buildTypes {

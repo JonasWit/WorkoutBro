@@ -11,7 +11,7 @@ keeps running with the screen off, and remembers your workouts.</p>
 
 <p>
   <a href="https://github.com/JonasWit/WorkoutBro/releases/latest"><img src="https://img.shields.io/github/v/release/JonasWit/WorkoutBro?style=flat-square&label=release&color=c9a227" alt="Latest release"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue?style=flat-square" alt="License: MIT"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MITNC--1.1-red?style=flat-square" alt="License: MITNC-1.1"></a>
   <a href="#installation"><img src="https://img.shields.io/badge/Android-7.0%2B-3ddc84?style=flat-square&logo=android&logoColor=white" alt="Android 7.0+"></a>
 </p>
 
@@ -110,6 +110,6 @@ move them is a manual export to a JSON file.
 
 ## License
 
-MIT — see [`LICENSE`](LICENSE) for details.
+MITNC-1.1 (MIT + No Capture, source-available) — see [`LICENSE`](LICENSE) for details.
 
 <div align="center"><sub>Built with Kotlin and Jetpack Compose.</sub></div>
